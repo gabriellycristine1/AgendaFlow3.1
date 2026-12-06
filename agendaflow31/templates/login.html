@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="panel narrow"><small>ACESSO RESTRITO</small><h1>Bem-vinda.</h1><form method="post"><input type="hidden" name="csrf" value="{{session.csrf}}"><label>Senha administrativa<input type="password" name="password" required></label><button>Entrar</button></form></section>{% endblock %}
